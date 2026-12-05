@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#700044">
+<meta name="description" content="Dahlia Events — thoughtful event styling, production and unforgettable celebrations.">
+<title>Dahlia Events | Plan. Style. Celebrate.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#65003f;--berry:#a00070;--pink:#e72aa9;--blush:#fff2f8;--ink:#21121d;--muted:#75636e;--white:#fff;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--sans);color:var(--ink);background:#fff}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.topbar{position:absolute;z-index:5;left:0;right:0;top:0;display:flex;align-items:center;justify-content:space-between;padding:18px clamp(20px,5vw,76px);background:rgba(255,246,251,.9);backdrop-filter:blur(14px);border-bottom:1px solid rgba(130,0,80,.1)}.brand{display:flex;align-items:center;gap:10px;color:var(--berry)}.brand-mark{font-family:var(--serif);font-style:italic;font-size:clamp(30px,4vw,48px);font-weight:600;line-height:.85}.brand small{display:block;letter-spacing:.5em;font-size:9px;text-align:center;margin-top:8px;font-weight:700}.nav{display:flex;gap:clamp(16px,2.8vw,42px);align-items:center;font-size:14px;font-weight:600}.nav a:hover{color:var(--berry)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;background:var(--berry);color:white;padding:14px 22px;font-weight:700;cursor:pointer;transition:.2s}.nav-cta:hover,.btn:hover{background:var(--wine);transform:translateY(-2px)}.menu-btn{display:none;border:0;background:none;font-size:26px;color:var(--wine)}
+.hero{min-height:760px;height:min(900px,100svh);position:relative;display:flex;align-items:center;padding:150px clamp(22px,5vw,78px) 120px;background:#31001f url("assets/hero-concept.jpg") center/cover no-repeat;color:#fff;isolation:isolate}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(40,0,28,.92) 0%,rgba(61,0,43,.76) 37%,rgba(53,0,37,.1) 76%),linear-gradient(0deg,rgba(40,0,28,.35),transparent 45%);z-index:-1}.hero-copy{max-width:670px}.eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:12px;font-weight:700}.hero h1{font:500 clamp(48px,7vw,92px)/1.03 var(--serif);margin:24px 0 18px}.hero h1 em{display:block;color:#ff69c9;font-weight:500}.hero p{max-width:560px;font-size:clamp(16px,1.5vw,19px);line-height:1.65;color:#fff0f8}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn.outline{background:transparent;border:1px solid rgba(255,255,255,.7)}.btn.outline:hover{background:white;color:var(--wine)}.hero-note{position:absolute;bottom:0;left:0;right:0;padding:22px clamp(20px,5vw,76px);display:flex;gap:clamp(18px,4vw,55px);align-items:center;background:rgba(255,250,253,.96);color:var(--ink);border-radius:0 80px 0 0;max-width:950px}.proof{display:flex;gap:12px;align-items:center;font-size:14px;font-weight:600}.proof b{color:var(--berry);font-size:25px}
+.section{padding:95px clamp(20px,6vw,90px)}.section-head{text-align:center;max-width:700px;margin:0 auto 42px}.kicker{color:var(--berry);text-transform:uppercase;letter-spacing:.25em;font-size:11px;font-weight:700}.section h2{font:500 clamp(34px,4vw,52px)/1.12 var(--serif);margin:12px 0}.section-head p{color:var(--muted);line-height:1.7}.services{background:var(--blush)}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:1180px;margin:auto}.service{background:white;padding:28px 24px;border:1px solid #f1dce8;border-radius:18px;min-height:190px;transition:.2s}.service:hover{transform:translateY(-5px);box-shadow:0 16px 35px #5a003014}.service .symbol{font-size:27px;color:var(--berry)}.service h3{font:600 21px var(--serif);margin:17px 0 8px}.service p{font-size:13px;line-height:1.6;color:var(--muted);margin:0}
+.gallery-grid{display:grid;grid-template-columns:1.15fr .85fr .85fr;grid-template-rows:260px 260px;gap:14px;max-width:1180px;margin:auto}.gallery-item{position:relative;overflow:hidden;border-radius:16px;background:#eee}.gallery-item:first-child{grid-row:span 2}.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.gallery-item:hover img{transform:scale(1.05)}.gallery-item span{position:absolute;bottom:0;left:0;right:0;padding:28px 18px 16px;color:white;font-weight:700;background:linear-gradient(transparent,rgba(30,0,20,.72))}
+.story{background:#320020;color:white;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.story .photo{min-height:420px;border-radius:20px;overflow:hidden}.story .photo img{width:100%;height:100%;object-fit:cover}.story h2{font:500 clamp(36px,4vw,54px)/1.12 var(--serif)}.story p{color:#f4dce9;line-height:1.8}.story .btn{margin-top:15px;background:#d21898}
+.booking{background:linear-gradient(135deg,#fff4fa,#f8e1ee)}.booking-wrap{max-width:1000px;margin:auto;display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}.booking-copy h2{font:500 clamp(35px,4vw,52px)/1.1 var(--serif)}.booking-copy p{color:var(--muted);line-height:1.75}.booking-card{background:white;padding:30px;border-radius:22px;box-shadow:0 18px 55px #65003f14}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:700;color:#5b4050}.field input,.field select,.field textarea{width:100%;border:1px solid #ead5e1;border-radius:10px;padding:12px 13px;background:#fffafd;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--berry);box-shadow:0 0 0 3px #a0007014}.field textarea{min-height:95px;resize:vertical}.form-foot{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:18px}.fine{font-size:11px;color:#887582;line-height:1.5}.contact-strip{background:var(--wine);color:white;padding:35px clamp(20px,6vw,90px);display:flex;justify-content:space-between;gap:20px;align-items:center}.contact-strip h2{font:500 30px var(--serif);margin:0}.contact-strip p{margin:7px 0 0;color:#f3d8e8;font-size:13px}.footer{background:#250018;color:#f5ddeb;padding:28px clamp(20px,6vw,90px);display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:12px}.footer strong{color:#fff}.toast{position:fixed;right:20px;bottom:20px;z-index:20;max-width:360px;background:#260019;color:white;padding:16px 20px;border-radius:14px;box-shadow:0 10px 35px #0003;display:none}.toast.show{display:block;animation:pop .25s ease}@keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(max-width:850px){.nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff7fb;padding:20px 25px;flex-direction:column;align-items:flex-start;box-shadow:0 15px 25px #32002018}.nav.open{display:flex}.menu-btn{display:block}.topbar .nav-cta{display:none}.service-grid{grid-template-columns:repeat(2,1fr)}.story,.booking-wrap{grid-template-columns:1fr}.story .photo{min-height:300px}.gallery-grid{grid-template-rows:220px 220px}.hero{min-height:790px;height:auto}.hero-note{max-width:none;border-radius:0;justify-content:space-between;gap:12px}.proof{font-size:11px;gap:6px}.proof b{font-size:20px}}
+@media(max-width:560px){.hero{padding-top:135px;padding-bottom:185px;background-position:58% center}.hero:before{background:linear-gradient(90deg,rgba(40,0,28,.88),rgba(40,0,28,.48)),linear-gradient(0deg,rgba(40,0,28,.35),transparent)}.hero h1{font-size:52px}.hero-note{display:grid;grid-template-columns:1fr 1fr;padding:16px 20px}.service-grid{grid-template-columns:1fr 1fr;gap:10px}.service{padding:20px 15px;min-height:175px}.service h3{font-size:18px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:190px 190px 190px}.gallery-item:first-child{grid-row:auto;grid-column:span 2}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.booking-card{padding:20px}.contact-strip{align-items:flex-start;flex-direction:column}.section{padding-top:70px;padding-bottom:70px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="Dahlia Events home"><span><span class="brand-mark">Dahlia</span><small>EVENTS</small></span></a>
+  <nav class="nav" id="nav"><a href="#home">Home</a><a href="#services">Our Services</a><a href="#portfolio">Our Portfolio</a><a href="#about">About Us</a><a href="#booking">Contact</a></nav>
+  <a class="nav-cta" href="#booking">✦ &nbsp; Start planning</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="hero-copy">
+  <div class="eyebrow">Plan &nbsp; • &nbsp; Style &nbsp; • &nbsp; Celebrate</div>
+  <h1>Moments made <em>beautiful.</em></h1>
+  <p>Thoughtful event styling, stunning décor and seamless production — bringing your celebration to life with beauty and intention.</p>
+  <div class="hero-actions"><a class="btn" href="#booking">✧ &nbsp; Book Your Event &nbsp; →</a><a class="btn outline" href="#portfolio">Explore our work</a></div>
+ </div>
+ <div class="hero-note">
+  <div class="proof"><b>✦</b><span>Thoughtful<br>event styling</span></div>
+  <div class="proof"><b>♡</b><span>Designed around<br>your vision</span></div>
+  <div class="proof"><b>✧</b><span>Memorable<br>experiences</span></div>
+ </div>
+</section>
+
+<section class="section services" id="services">
+ <div class="section-head"><div class="kicker">What we do</div><h2>Every detail, beautifully considered.</h2><p>From intimate celebrations to statement-making productions, explore the ways Dahlia Events can help bring your occasion to life.</p></div>
+ <div class="service-grid">
+  <article class="service"><div class="symbol">✿</div><h3>Event Styling</h3><p>Atmosphere, colour and details brought together with a clear creative vision.</p></article>
+  <article class="service"><div class="symbol">❀</div><h3>Décor Design</h3><p>Beautiful backdrops, tablescapes, florals and statement installations.</p></article>
+  <article class="service"><div class="symbol">◇</div><h3>Event Production</h3><p>Thoughtful coordination of the visual and practical details of your event.</p></article>
+  <article class="service"><div class="symbol">♡</div><h3>Social & Corporate</h3><p>Distinctive settings for celebrations, brand moments and special gatherings.</p></article>
+ </div>
+</section>
+
+<section class="section" id="portfolio">
+ <div class="section-head"><div class="kicker">A glimpse of our work</div><h2>Beautiful spaces. Lasting memories.</h2><p>A small visual selection inspired by the event projects shared on Dahlia Events' Instagram profile.</p></div>
+ <div class="gallery-grid">
+  <a class="gallery-item" href="#booking"><img src="assets/reception.jpg" alt="Pink and purple reception with chandeliers"><span>Elegant reception styling</span></a>
+  <a class="gallery-item" href="#booking"><img src="assets/baby-bloom.jpg" alt="Baby Bloom event backdrop and floral styling"><span>Baby Bloom celebration</span></a>
+  <a class="gallery-item" href="#booking"><img src="assets/burgundy-wall.jpg" alt="Burgundy floral event installation"><span>Burgundy statement décor</span></a>
+  <a class="gallery-item" href="#booking"><img src="assets/christmas-launch.jpg" alt="Burgundy Christmas brand launch entrance"><span>Brand launch experience</span></a>
+  <a class="gallery-item" href="#booking"><img src="assets/welcome-installation.jpg" alt="Welcome installation with flowers"><span>Signature welcome moments</span></a>
+ </div>
+</section>
+
+<section class="section story" id="about">
+ <div class="photo"><img src="assets/christmas-launch.jpg" alt="A burgundy event entrance installation"></div>
+ <div><div class="kicker" style="color:#ff8bd5">The Dahlia touch</div><h2>Your vision deserves a beautiful setting.</h2><p>Every celebration has its own story. Our approach begins with listening to your ideas, understanding the feeling you want to create, and shaping the details into an experience your guests will remember.</p><p>Whether you're planning a wedding, a milestone celebration or a brand event, let's make the setting feel unmistakably yours.</p><a class="btn" href="#booking">Let's create something beautiful →</a></div>
+</section>
+
+<section class="section booking" id="booking">
+ <div class="booking-wrap">
+  <div class="booking-copy"><div class="kicker">Let's talk details</div><h2>Tell us what you're dreaming of.</h2><p>Share a few details about your occasion. We'll prepare your enquiry so you can send it directly to the Dahlia Events team.</p><p class="fine">This is a concept demo. The final website can connect this form to Dahlia Events' confirmed business email, booking workflow and WhatsApp number.</p></div>
+  <form class="booking-card" id="bookingForm">
+   <div class="form-grid">
+    <div class="field"><label for="name">Your name *</label><input id="name" name="name" placeholder="Full name" required></div>
+    <div class="field"><label for="phone">Phone / WhatsApp *</label><input id="phone" name="phone" type="tel" placeholder="+234..." required></div>
+    <div class="field"><label for="event">Event type *</label><select id="event" name="event" required><option value="">Choose an event</option><option>Wedding</option><option>Birthday / milestone</option><option>Baby shower / naming</option><option>Corporate / brand event</option><option>Private celebration</option><option>Other</option></select></div>
+    <div class="field"><label for="date">Preferred event date</label><input id="date" name="date" type="date"></div>
+    <div class="field"><label for="guests">Estimated guests</label><select id="guests" name="guests"><option value="">Select guest range</option><option>Under 50</option><option>50–100</option><option>100–200</option><option>200–500</option><option>500+</option><option>Not sure yet</option></select></div>
+    <div class="field"><label for="budget">Estimated budget</label><select id="budget" name="budget"><option value="">Prefer to discuss</option><option>Below ₦1 million</option><option>₦1m – ₦3m</option><option>₦3m – ₦5m</option><option>₦5m – ₦10m</option><option>₦10m+</option></select></div>
+    <div class="field full"><label for="details">Tell us a little about your vision</label><textarea id="details" name="details" placeholder="Venue, preferred colours, ideas, location or anything else we should know..."></textarea></div>
+   </div>
+   <div class="form-foot"><button class="btn" type="submit">Prepare my enquiry &nbsp; →</button><span class="fine">No payment required. This is an enquiry, not a confirmed booking.</span></div>
+  </form>
+ </div>
+</section>
+
+<section class="contact-strip"><div><h2>Ready to make your next event unforgettable?</h2><p>Let's start with your idea. We'll take it from there.</p></div><a class="btn" href="#booking">Start your enquiry →</a></section>
+</main>
+<footer class="footer"><span><strong>Dahlia Events</strong> · Plan. Style. Celebrate.</span><span>Website concept by <strong>Elanes Digital Studio</strong></span><span>© <span id="year"></span> Dahlia Events · Demo concept</span></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const nav=document.getElementById('nav'), menuBtn=document.getElementById('menuBtn');
+menuBtn.addEventListener('click',()=>{nav.classList.toggle('open');menuBtn.textContent=nav.classList.contains('open')?'×':'☰'});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const form=document.getElementById('bookingForm'), toast=document.getElementById('toast');
+function notify(message){toast.textContent=message;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),6500)}
+form.addEventListener('submit',e=>{
+ e.preventDefault();
+ const d=new FormData(form);
+ const lines=[
+  'Hello Dahlia Events! I would love to make an event enquiry.',
+  '',
+  'Name: '+d.get('name'),
+  'Phone: '+d.get('phone'),
+  'Event type: '+d.get('event'),
+  'Preferred date: '+(d.get('date')||'Not specified'),
+  'Estimated guests: '+(d.get('guests')||'Not specified'),
+  'Estimated budget: '+(d.get('budget')||'Prefer to discuss'),
+  'My vision: '+(d.get('details')||'I would love to discuss the details.')
+ ];
+ const message=lines.join('\n');
+ // No official business WhatsApp number was supplied for this concept.
+ // The share URL opens WhatsApp with the enquiry text; connect the verified number before launch.
+ const url='https://wa.me/?text='+encodeURIComponent(message);
+ notify('Your enquiry is ready. WhatsApp will open so you can choose the Dahlia Events contact. This demo does not submit or store your details.');
+ window.open(url,'_blank','noopener,noreferrer');
+});
+</script>
+</body>
+</html>
